@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:50:15Z",
+  "generated_at": "2026-12-16T08:53:56Z",
   "installation_id": "55c872c2-7da3-4884-8aea-33ba141aff12",
   "integrity_flags": [],
-  "log_head_hash": "2b0a97cd7fa116df55937afa76579e6c82343dd226f9314d2f84dab7a8275805",
-  "log_head_seq": 48,
-  "previous_commit": "397c1f59793a1a2a4c2299fed4e7a5ff5d326dda",
-  "previous_snapshot_hash": "e385fd3e1281b1a9780f90f22f1fdbf61462fcc53e00f7682d97cd6c7c419fe3",
+  "log_head_hash": "de6eb2c6bd27537386f31fcb3f0a66a2a418bb520c5dff669ef98b9c2e4f14b9",
+  "log_head_seq": 50,
+  "previous_commit": "c9222bf51992832b4fcc0687113b30390b9eba63",
+  "previous_snapshot_hash": "b8a8c4f23782cfdcd3daee5183c0dc6443e112045917706c10607d0023086e5c",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "daa78d7f-3fee-43ec-8633-6bb8947d266e",
+  "snapshot_id": "77e09392-a337-436b-a4b6-37eb61431c30",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -331,9 +331,12 @@
           },
           {
             "activity_id": "m3-queue-stacks",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-real-life",
@@ -346,7 +349,7 @@
           },
           {
             "activity_id": "m3-valid-parentheses",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -354,7 +357,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m3-stack-queue"
@@ -648,7 +651,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 208
+    "xp_total": 216
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -661,6 +664,7 @@
     "work/m2-pointers-window/m2-pair-target.py",
     "work/m2-pointers-window/m2-valid-palindrome.py",
     "work/m3-stack-queue/m3-fix-queue.py",
+    "work/m3-stack-queue/m3-queue-stacks.py",
     "work/m3-stack-queue/m3-valid-parentheses.py"
   ]
 }

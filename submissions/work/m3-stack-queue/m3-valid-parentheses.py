@@ -9,5 +9,6 @@ def is_valid(s):
             stack.append(ch)
     return not stack
 
+
 for s in ["()", "()[]{}", "(]", "([)]", "{[]}"]:
     print(is_valid(s))
